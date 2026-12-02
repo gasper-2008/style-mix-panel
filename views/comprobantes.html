@@ -1,0 +1,57 @@
+<div class="row g-4">
+    <div class="col-12 col-lg-4">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <h4 class="h6 fw-bold text-uppercase mb-3">Emitir Comprobante</h4>
+                <form id="form-emitir-comprobante" class="d-flex flex-column gap-2">
+                    <label class="form-label small fw-semibold mb-0">Pedido *</label>
+                    <select id="comp-id-pedido" class="form-select form-select-sm" required></select>
+
+                    <label class="form-label small fw-semibold mb-0">Tipo de comprobante *</label>
+                    <select id="comp-tipo" class="form-select form-select-sm">
+                        <option value="Boleta">Boleta</option>
+                        <option value="Factura">Factura</option>
+                        <option value="Nota de Venta">Nota de Venta</option>
+                    </select>
+
+                    <div class="row g-2">
+                        <div class="col-5">
+                            <input type="text" id="comp-serie" class="form-control form-control-sm" value="B001" placeholder="Serie" required>
+                        </div>
+                        <div class="col-7">
+                            <input type="number" id="comp-numero" class="form-control form-control-sm" placeholder="Número *" required>
+                        </div>
+                    </div>
+
+                    <input type="text" id="comp-doc" class="form-control form-control-sm" placeholder="DNI / RUC cliente *" required>
+                    <input type="text" id="comp-razon" class="form-control form-control-sm" placeholder="Nombre o Razón Social *" required>
+                    <button type="submit" class="btn btn-dark btn-sm fw-bold mt-1">Emitir Comprobante</button>
+                </form>
+                <small id="comprobantes-feedback" class="d-block mt-2 small"></small>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-lg-8">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <h4 class="h6 fw-bold text-uppercase mb-3">Comprobantes Emitidos</h4>
+                <div class="table-responsive">
+                    <table class="table table-sm table-panel align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th>Comprobante</th>
+                                <th>Pedido</th>
+                                <th>Cliente / Doc</th>
+                                <th>Total</th>
+                                <th>Estado</th>
+                                <th class="text-end">Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody id="comprobantes-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

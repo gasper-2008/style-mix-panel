@@ -1,0 +1,55 @@
+<div class="row g-4">
+    <div class="col-12 col-lg-4">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <h4 class="h6 fw-bold text-uppercase mb-3">Nuevo Producto</h4>
+                <form id="form-nuevo-producto" class="d-flex flex-column gap-2">
+                    <input type="text" id="prod-nombre" class="form-control form-control-sm" placeholder="Nombre del producto *" required>
+                    <textarea id="prod-descripcion" class="form-control form-control-sm" rows="2" placeholder="Descripción"></textarea>
+                    <div class="row g-2">
+                        <div class="col-6">
+                            <input type="number" step="0.01" id="prod-precio" class="form-control form-control-sm" placeholder="Precio S/ *" required>
+                        </div>
+                        <div class="col-6">
+                            <input type="number" step="0.01" id="prod-precio-ant" class="form-control form-control-sm" placeholder="Precio ant.">
+                        </div>
+                    </div>
+                    <input type="text" id="prod-etiqueta" class="form-control form-control-sm" placeholder="Etiqueta (ej. MÁS VENDIDO)">
+                    <select id="prod-estado" class="form-select form-select-sm">
+                        <option value="publicado">publicado</option>
+                        <option value="borrador">borrador</option>
+                        <option value="inactivo">inactivo</option>
+                    </select>
+                    <button type="submit" class="btn btn-dark btn-sm fw-bold mt-1">Guardar Producto</button>
+                </form>
+                <small id="catalogo-feedback" class="d-block mt-2 small"></small>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-lg-8">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                    <h4 class="h6 fw-bold text-uppercase m-0">Productos y Variantes (Stock / Tonos / Tamaños)</h4>
+                    <input type="search" id="filtro-catalogo-admin" class="form-control form-control-sm w-auto" placeholder="Buscar...">
+                </div>
+                <div class="table-responsive">
+                    <table class="table table-sm table-panel align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Producto</th>
+                                <th>Precio</th>
+                                <th>Estado</th>
+                                <th>Variantes</th>
+                                <th class="text-end">Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody id="catalogo-admin-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

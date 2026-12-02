@@ -1,0 +1,30 @@
+<div class="card border-0 shadow-sm">
+    <div class="card-body">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <h4 class="h6 fw-bold text-uppercase m-0">Moderación de Valoraciones</h4>
+            <select id="filtro-estado-valoracion" class="form-select form-select-sm w-auto">
+                <option value="">Todas</option>
+                <option value="visible">visible</option>
+                <option value="pendiente">pendiente</option>
+                <option value="oculto">oculto</option>
+            </select>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-sm table-panel align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Producto</th>
+                        <th>Cliente</th>
+                        <th>★</th>
+                        <th>Comentario</th>
+                        <th>Estado</th>
+                        <th class="text-end">Moderar</th>
+                    </tr>
+                </thead>
+                <tbody id="valoraciones-admin-tbody"></tbody>
+            </table>
+        </div>
+    </div>
+</div>

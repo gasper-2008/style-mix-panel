@@ -1,0 +1,32 @@
+<div class="card border-0 shadow-sm">
+    <div class="card-body">
+        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-3">
+            <h4 class="h6 fw-bold text-uppercase m-0">Pedidos, Pagos y Entregas</h4>
+            <select id="filtro-estado-pedido" class="form-select form-select-sm w-auto">
+                <option value="">Todos los estados</option>
+                <option value="pendiente">pendiente</option>
+                <option value="confirmado">confirmado</option>
+                <option value="enviado">enviado</option>
+                <option value="entregado">entregado</option>
+                <option value="cancelado">cancelado</option>
+            </select>
+        </div>
+
+        <div class="table-responsive">
+            <table class="table table-sm table-panel align-middle mb-0">
+                <thead>
+                    <tr>
+                        <th>Código</th>
+                        <th>Cliente</th>
+                        <th>Total</th>
+                        <th>Estado Pedido</th>
+                        <th>Pago</th>
+                        <th>Entrega</th>
+                        <th class="text-end">Gestionar</th>
+                    </tr>
+                </thead>
+                <tbody id="pedidos-admin-tbody"></tbody>
+            </table>
+        </div>
+    </div>
+</div>

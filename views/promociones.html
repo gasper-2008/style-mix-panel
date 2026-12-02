@@ -1,0 +1,95 @@
+<div class="row g-4">
+    <div class="col-12 col-lg-6">
+        <div class="card border-0 shadow-sm mb-4">
+            <div class="card-body">
+                <h4 class="h6 fw-bold text-uppercase mb-3">Registrar / Actualizar Tarifa de Envío</h4>
+                <form id="form-tarifa" class="row g-2">
+                    <div class="col-12 col-sm-6">
+                        <input type="text" id="tarifa-metodo" class="form-control form-control-sm" placeholder="Método (ej. Motorizado)" required>
+                    </div>
+                    <div class="col-12 col-sm-6">
+                        <input type="text" id="tarifa-zona" class="form-control form-control-sm" placeholder="Zona (ej. Lima Norte)" required>
+                    </div>
+                    <div class="col-6">
+                        <input type="number" step="0.01" id="tarifa-costo" class="form-control form-control-sm" placeholder="Costo S/ *" required>
+                    </div>
+                    <div class="col-6 d-flex align-items-center">
+                        <div class="form-check">
+                            <input class="form-check-input" type="checkbox" id="tarifa-cotizar">
+                            <label class="form-check-label small" for="tarifa-cotizar">Por cotizar</label>
+                        </div>
+                    </div>
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-dark btn-sm fw-bold">Guardar Tarifa</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <h4 class="h6 fw-bold text-uppercase mb-3">Tarifas Configuradas</h4>
+                <div class="table-responsive">
+                    <table class="table table-sm table-panel align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th>Método</th>
+                                <th>Zona</th>
+                                <th>Costo</th>
+                                <th>Cotizar</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tarifas-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-lg-6">
+        <div class="card border-0 shadow-sm mb-4">
+            <div class="card-body">
+                <h4 class="h6 fw-bold text-uppercase mb-3">Nuevo Cupón de Descuento</h4>
+                <form id="form-descuento" class="row g-2">
+                    <div class="col-6">
+                        <input type="text" id="desc-codigo" class="form-control form-control-sm text-uppercase" placeholder="Código (ej. BEAUTY10)" required>
+                    </div>
+                    <div class="col-6">
+                        <select id="desc-tipo" class="form-select form-select-sm">
+                            <option value="porcentaje">porcentaje (%)</option>
+                            <option value="monto">monto fijo (S/)</option>
+                        </select>
+                    </div>
+                    <div class="col-6">
+                        <input type="number" step="0.01" id="desc-valor" class="form-control form-control-sm" placeholder="Valor (ej. 10)" required>
+                    </div>
+                    <div class="col-6">
+                        <input type="date" id="desc-fin" class="form-control form-control-sm">
+                    </div>
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-dark btn-sm fw-bold">Crear Descuento</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <h4 class="h6 fw-bold text-uppercase mb-3">Cupones de Descuento</h4>
+                <div class="table-responsive">
+                    <table class="table table-sm table-panel align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Tipo / Valor</th>
+                                <th>Estado</th>
+                                <th class="text-end">Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody id="descuentos-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

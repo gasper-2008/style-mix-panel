@@ -1,0 +1,80 @@
+<div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-4">
+    <div>
+        <h3 class="h6 fw-bold text-uppercase mb-0">Métricas y Reportes de Ventas</h3>
+        <small class="text-muted">Indicadores en vivo y registro en reporte_ventas</small>
+    </div>
+    <button type="button" id="btn-generar-reporte" class="btn btn-dark btn-sm fw-bold">
+        <i class="bi bi-file-earmark-bar-graph me-1"></i>Generar Reporte del Mes
+    </button>
+</div>
+
+<div class="row g-3 mb-4" id="reportes-kpis">
+    <div class="col-12 col-sm-6 col-xl-3">
+        <div class="kpi-card">
+            <div class="kpi-label">Ventas Totales</div>
+            <div class="kpi-value" id="kpi-ventas-total">S/ 0.00</div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-3">
+        <div class="kpi-card">
+            <div class="kpi-label">Pedidos Registrados</div>
+            <div class="kpi-value" id="kpi-pedidos-total">0</div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-3">
+        <div class="kpi-card">
+            <div class="kpi-label">Ticket Promedio</div>
+            <div class="kpi-value" id="kpi-ticket-promedio">S/ 0.00</div>
+        </div>
+    </div>
+    <div class="col-12 col-sm-6 col-xl-3">
+        <div class="kpi-card">
+            <div class="kpi-label">Reseñas Activas</div>
+            <div class="kpi-value" id="kpi-resenas-total">0</div>
+        </div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-12 col-lg-5">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <h4 class="h6 fw-bold text-uppercase mb-3">Productos Más Vendidos</h4>
+                <div class="table-responsive">
+                    <table class="table table-sm table-panel align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th>Producto</th>
+                                <th class="text-end">Unid.</th>
+                                <th class="text-end">Monto</th>
+                            </tr>
+                        </thead>
+                        <tbody id="top-productos-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-12 col-lg-7">
+        <div class="card border-0 shadow-sm">
+            <div class="card-body">
+                <h4 class="h6 fw-bold text-uppercase mb-3">Historial de Reportes Guardados</h4>
+                <div class="table-responsive">
+                    <table class="table table-sm table-panel align-middle mb-0">
+                        <thead>
+                            <tr>
+                                <th>ID</th>
+                                <th>Rango</th>
+                                <th>Pedidos</th>
+                                <th>Total</th>
+                                <th>Estado</th>
+                            </tr>
+                        </thead>
+                        <tbody id="historial-reportes-tbody"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
